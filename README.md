@@ -2,6 +2,8 @@
 
 This example shows how to scrape remote job listings from [We Work Remotely](https://weworkremotely.com) using the [We Work Remotely Scraper](https://apify.com/piotrv1001/we-work-remotely-scraper) Apify actor — no custom scraper code required. Just call the actor via the Apify API client, pass your target URL, and get structured job data back in seconds.
 
+![We Work Remotely scraper results](wwr_results.png)
+
 ## What this example does
 
 - Calls the `piotrv1001/we-work-remotely-scraper` Apify actor

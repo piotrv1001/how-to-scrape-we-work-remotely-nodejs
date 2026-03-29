@@ -1,0 +1,47 @@
+[
+  {
+    "companyLogo": "https://we-work-remotely.imgix.net/logos/0081/8410/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress",
+    "jobTitle": "AI (LLM) Fullstack Engineer",
+    "postedTimeAgo": "4d",
+    "companyName": "CloudDevs",
+    "jobLocation": "San Francisco",
+    "categories": [
+      "Featured",
+      "Full-Time",
+      "Latin America Only",
+      "Europe Only",
+      "UK Only",
+      "Canada Only"
+    ],
+    "jobLink": "https://weworkremotely.com/remote-jobs/clouddevs-ai-llm-fullstack-engineer-3",
+    "companyLink": "https://weworkremotely.com/company/clouddevs"
+  },
+  {
+    "companyLogo": "https://we-work-remotely.imgix.net/logos/0083/7653/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress",
+    "jobTitle": "Software Design Engineer",
+    "postedTimeAgo": "4d",
+    "companyName": "Elite Software Automation",
+    "jobLocation": "Virtual",
+    "categories": [
+      "Featured",
+      "Full-Time",
+      "$75,000 - $99,999 USD",
+      "Anywhere in the World"
+    ],
+    "jobLink": "https://weworkremotely.com/remote-jobs/elite-software-automation-software-design-engineer",
+    "companyLink": "https://weworkremotely.com/company/elite-software-automation"
+  },
+  {
+    "companyLogo": "https://we-work-remotely.imgix.net/logos/0079/1234/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress",
+    "jobTitle": "Senior Frontend Developer",
+    "postedTimeAgo": "2d",
+    "companyName": "RemoteFirst Inc.",
+    "jobLocation": "Worldwide",
+    "categories": [
+      "Full-Time",
+      "Anywhere in the World"
+    ],
+    "jobLink": "https://weworkremotely.com/remote-jobs/remotefirst-senior-frontend-developer",
+    "companyLink": "https://weworkremotely.com/company/remotefirst-inc"
+  }
+]
